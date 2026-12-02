@@ -1,0 +1,34 @@
+# Data are restricted or licensed (MarketScan, SickMix) and never committed.
+# The only tracked file under data/ is the parameter table.
+data/*
+!data/input/
+data/input/*
+!data/input/parameters/
+
+# Reference script that embeds SickMix study IDs; kept locally only
+data-raw/reference/contact_matrix_weighting_template.R
+
+# Local-only project material
+manuscript/
+correspondence/
+docs/reference/
+CLAUDE.md
+AGENTS.md
+.claude/
+
+# Pipeline and HPC by-products
+logs/
+workflows/
+Rplots.pdf
+
+# R and RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.Renviron
+
+# Office files and OS files
+*.docx
+*.pptx
+.DS_Store
